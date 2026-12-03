@@ -1,0 +1,4 @@
+# PN Scripts: default funding links for every public repository in the pnscripts organisation.
+# Support goes through stores that sell to the buyer themselves (itch.io and Gumroad),
+# and through the paid editions listed on our own site.
+custom: ["https://pnscripts.itch.io", "https://pnscripts.gumroad.com", "https://pnscripts.com/marketplace"]
